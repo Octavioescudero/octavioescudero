@@ -22,7 +22,7 @@ DevOps con 5 años de experiencia en infraestructura híbrida (on-premise, AWS y
 - Monitoreo de servidores, servicios y backups con Zabbix y Grafana, incluidas integraciones propias para Veeam Backup & Replication, con alertas tempranas ante fallas.
 - Implementación de Grafana y Power BI Report Server para que las áreas de negocio cuenten con reportes y métricas en vivo.
 - Desarrollo de herramientas de automatización e integración con IA que conectan productos corporativos como Veeam, ManageEngine Endpoint Central y Google Workspace, y agilizan la operación de la infraestructura.
-- Análisis funcional y desarrollo backend en PHP del sistema corporativo de gestión comercial y administrativa: relevamiento, reglas de negocio, nuevos módulos y resolución de incidentes.
+- Análisis funcional y desarrollo backend en PHP y SQL del sistema corporativo de gestión comercial y administrativa: relevamiento, reglas de negocio, nuevos módulos y resolución de incidentes.
 - Documentación técnica, gestión de cambios con Git y soporte a usuarios internos.
 
 ## Proyecto final de carrera
@@ -50,7 +50,7 @@ Instituto Privado Parroquial San Roque · 2013 — 2020 · Córdoba, Argentina
 - **CI/CD y automatización:** GitLab CI/CD, Git, Bash, PowerShell, Terraform (básico).
 - **Monitoreo, backup y reporting:** Zabbix, Grafana, Power BI Report Server, Veeam Backup & Replication.
 - **Plataformas corporativas:** ManageEngine Endpoint Central, Google Workspace, UniFi.
-- **Desarrollo:** PHP, JavaScript, Node.js, Python, APIs REST.
+- **Desarrollo:** PHP, SQL, JavaScript, Node.js, Python, APIs REST.
 - **IA aplicada:** Integraciones con IA, Automatización, Claude Code, OpenCode.
 - **Análisis y gestión:** Análisis funcional, Relevamiento de requerimientos, Documentación técnica, Scrum, Jira.
 
