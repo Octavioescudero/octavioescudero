@@ -1,0 +1,156 @@
+{
+  "nombre": "Octavio Matias Escudero Marusich",
+  "titular": "DevOps Engineer",
+  "subtitular": "Infrastructure, CI/CD, monitoring and automation · Backend development",
+  "ubicacion": "Córdoba, Argentina",
+  "email": "octavioescudero448@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/octavioescudero",
+  "github": "https://github.com/Octavioescudero",
+  "descripcionMeta": "Resume of Octavio Matias Escudero Marusich, DevOps Engineer based in Córdoba, Argentina: hybrid infrastructure, CI/CD, monitoring, AI-driven automation and backend development.",
+  "perfil": "DevOps engineer with 5 years of experience in hybrid infrastructure (on-premise, AWS and DigitalOcean), CI/CD with GitLab, monitoring with Zabbix and Grafana, and reporting with Power BI Report Server. I combine running production environments with backend development and business analysis for corporate systems, and I build tools that bring AI into the team's daily work. Advanced student of Information Systems Engineering (UTN-FRC).",
+  "destacados": [
+    { "etiqueta": "Current role", "valor": "DevOps / Full Stack at Grupo Conectar" },
+    { "etiqueta": "Experience", "valor": "5 years · since December 2021" },
+    { "etiqueta": "Focus", "valor": "Infrastructure, CI/CD, monitoring and automation" },
+    { "etiqueta": "Education", "valor": "Information Systems Engineering (UTN-FRC) · advanced student" }
+  ],
+  "experiencia": [
+    {
+      "puesto": "DevOps | Full Stack Developer",
+      "empresa": "Grupo Conectar",
+      "ubicacion": "Córdoba, Argentina",
+      "desde": "Dec 2021",
+      "hasta": "Present",
+      "logros": [
+        "Managed hybrid on-premise and cloud infrastructure (VMware vSphere, AWS, DigitalOcean, Cloudflare): Linux and Windows Server hosts, Nginx, Active Directory and Mikrotik, Cisco and Ubiquiti networks.",
+        "Designed and maintained GitLab CI/CD pipelines and Docker containers for automated deployments to test, staging and production.",
+        "Monitored servers, services and backups with Zabbix and Grafana, including custom integrations for Veeam Backup & Replication, with early alerting on failures.",
+        "Rolled out Grafana and Power BI Report Server so business teams have live reports and metrics.",
+        "Built automation and AI integration tools that connect corporate products such as Veeam, ManageEngine Endpoint Central and Google Workspace, speeding up infrastructure operations.",
+        "Business analysis and PHP backend development for the company's commercial and administrative management system: requirements gathering, business rules, new modules and incident resolution.",
+        "Technical documentation, Git-based change management and internal user support."
+      ]
+    }
+  ],
+  "tesis": {
+    "titulo": "Aurora: in-home support and monitoring for people with Alzheimer's",
+    "institucion": "UTN Córdoba",
+    "anio": "2026",
+    "metodologia": "Scrum",
+    "puntos": [
+      "Ecosystem for people with Alzheimer's (FAST ≤5): voice assistant on Raspberry Pi, biometric wearable, caregiver app and AI-powered backend.",
+      "Backend / DevOps role: defined architecture, stack and timeline; worked on the Django/DRF backend, infrastructure and deployments. Outcome: end-to-end working prototype."
+    ]
+  },
+  "educacion": [
+    {
+      "titulo": "Information Systems Engineering",
+      "institucion": "Universidad Tecnológica Nacional (UTN), Córdoba",
+      "periodo": "2021 — Present",
+      "nota": "Advanced student: 3 courses left to graduate",
+      "graduacionPrevista": null
+    },
+    {
+      "titulo": "Electronics Technician",
+      "institucion": "Instituto Privado Parroquial San Roque",
+      "periodo": "2013 — 2020",
+      "nota": "Córdoba, Argentina",
+      "graduacionPrevista": null
+    }
+  ],
+  "habilidades": [
+    { "grupo": "Infrastructure and cloud", "items": ["Linux", "Windows Server", "VMware vSphere", "Active Directory", "AWS", "DigitalOcean", "Cloudflare", "Nginx", "Docker", "Networking (Mikrotik, Cisco, Ubiquiti)"] },
+    { "grupo": "CI/CD and automation", "items": ["GitLab CI/CD", "Git", "Bash", "PowerShell", "Terraform (basic)"] },
+    { "grupo": "Monitoring, backup and reporting", "items": ["Zabbix", "Grafana", "Power BI Report Server", "Veeam Backup & Replication"] },
+    { "grupo": "Corporate platforms", "items": ["ManageEngine Endpoint Central", "Google Workspace", "UniFi"] },
+    { "grupo": "Development", "items": ["PHP", "JavaScript", "Node.js", "Python", "REST APIs"] },
+    { "grupo": "Applied AI", "items": ["AI integrations", "Automation", "Claude Code", "OpenCode"] },
+    { "grupo": "Analysis and management", "items": ["Business analysis", "Requirements gathering", "Technical documentation", "Scrum", "Jira"] }
+  ],
+  "idiomas": [
+    { "idioma": "Spanish", "nivel": "native" },
+    { "idioma": "English", "nivel": "basic (technical reading)" }
+  ],
+  "casos": [
+    {
+      "categoria": "ia",
+      "tipo": "AI for operations",
+      "alcance": "Corporate work · private",
+      "titulo": "Automation and AI integration",
+      "contexto": "Operational data was spread across different products and consoles, and every question meant logging into each one separately.",
+      "aporte": "I built tools that connect corporate products such as Veeam, UniFi, ManageEngine Endpoint Central, Google Workspace and Power BI Report Server to AI assistants, with read-only access and least-privilege accounts.",
+      "resultado": "Faster, centralized and safer operational queries for the team.",
+      "tags": ["Node.js", "REST APIs", "AI", "Veeam", "ManageEngine", "Google Workspace"]
+    },
+    {
+      "categoria": "infra",
+      "tipo": "Software delivery",
+      "alcance": "Corporate work · private",
+      "titulo": "CI/CD pipelines",
+      "contexto": "Changes have to go through several environments before reaching production.",
+      "aporte": "I design and maintain GitLab CI/CD pipelines that automate tests, validations and per-environment deployments using Docker containers.",
+      "resultado": "Repeatable deployments and automatic validation on every change instead of manual steps.",
+      "tags": ["GitLab CI", "Docker", "Git"]
+    },
+    {
+      "categoria": "infra",
+      "tipo": "Infrastructure",
+      "alcance": "Corporate work · private",
+      "titulo": "Hybrid and cloud infrastructure",
+      "contexto": "Services spread across on-premise VMware virtualization, AWS, DigitalOcean and Cloudflare, with multi-vendor networks.",
+      "aporte": "I manage Linux and Windows Server hosts, Nginx, Active Directory and Mikrotik, Cisco and Ubiquiti networks, and take part in configuring, maintaining and evolving the environments.",
+      "resultado": "Day-to-day operation and service continuity across hybrid environments.",
+      "tags": ["AWS", "DigitalOcean", "VMware", "Cloudflare", "Linux", "Windows Server", "Active Directory", "Nginx", "Mikrotik", "Cisco", "Ubiquiti"]
+    },
+    {
+      "categoria": "operaciones",
+      "tipo": "Monitoring",
+      "alcance": "Corporate work · private",
+      "titulo": "Monitoring and alerting",
+      "contexto": "Failures in services, backups or scheduled jobs often go unnoticed until someone needs the data.",
+      "aporte": "I implemented and extended monitoring with Zabbix and Grafana across servers, services and critical processes, with custom templates and integrations for Veeam Backup & Replication and Power BI Report Server.",
+      "resultado": "Early failure detection and better operational visibility.",
+      "tags": ["Zabbix", "Grafana", "Veeam", "PowerShell", "Linux"]
+    },
+    {
+      "categoria": "operaciones",
+      "tipo": "Operations",
+      "alcance": "Corporate work · private",
+      "titulo": "Documentation and change management",
+      "contexto": "Operational knowledge lived in people's heads and in scattered documents.",
+      "aporte": "I organized technical documentation, inventory and procedures in a version-controlled repository with a reviewed change workflow.",
+      "resultado": "A single source of truth for the team and traceable changes.",
+      "tags": ["Git", "GitLab", "Documentation", "Runbooks"]
+    },
+    {
+      "categoria": "backend",
+      "tipo": "Backend development",
+      "alcance": "Corporate work · private",
+      "titulo": "Corporate management system",
+      "contexto": "A corporate system brings together administrative, commercial and operational processes from several departments.",
+      "aporte": "As business analyst and developer, I gather requirements, define business rules, build PHP modules and handle incidents.",
+      "resultado": "Processes from several departments integrated into one system and kept running in production.",
+      "tags": ["PHP", "Business analysis", "Business rules", "GitLab", "APIs"]
+    },
+    {
+      "categoria": "reporting",
+      "tipo": "Reporting",
+      "alcance": "Corporate work · private",
+      "titulo": "Reporting and data visualization",
+      "contexto": "Business teams needed live reports and metrics to follow day-to-day operations.",
+      "aporte": "I championed and led the rollout of Grafana and Power BI Report Server as internal reporting and dashboard platforms.",
+      "resultado": "Dashboards and reports available for operational and business tracking.",
+      "tags": ["Grafana", "Power BI Report Server", "Reporting"]
+    },
+    {
+      "categoria": "educativo",
+      "tipo": "Capstone project",
+      "alcance": "UTN-FRC · 2026",
+      "titulo": "Aurora: in-home support and monitoring for people with Alzheimer's",
+      "contexto": "Capstone project built with Scrum to support and monitor people with Alzheimer's (FAST ≤5) at home.",
+      "aporte": "As Backend / DevOps, I defined architecture, stack and timeline, and worked on the Django/DRF backend, infrastructure and deployments.",
+      "resultado": "Working prototype with caregiver app, backend, Raspberry Pi device and AI worker.",
+      "tags": ["Python", "Django", "DRF", "Raspberry Pi", "AI", "Scrum"]
+    }
+  ]
+}

@@ -27,7 +27,9 @@
     function setOpen(isOpen) {
       nav.classList.toggle('is-open', isOpen);
       toggle.setAttribute('aria-expanded', String(isOpen));
-      toggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+      var en = document.documentElement.lang === 'en';
+      var label = isOpen ? (en ? 'Close menu' : 'Cerrar menú') : (en ? 'Open menu' : 'Abrir menú');
+      toggle.setAttribute('aria-label', label);
     }
 
     toggle.addEventListener('click', function () {
