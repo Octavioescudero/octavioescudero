@@ -12,6 +12,7 @@ Sitio estático personal con el CV y los casos de trabajo. Sin frameworks ni dep
 | `public/index.html`, `public/proyectos.html` | Sitio generado: CV y casos con filtros |
 | `public/cv.html`, `public/cv.pdf` | CV de una página, una columna, texto real: el formato que leen los ATS |
 | `public/CV.md` | El mismo CV en Markdown, para copiar en formularios |
+| `cv/variantes/*.json` | Variantes para postulaciones puntuales: pisan claves del CV base y generan solo un PDF en `private/` (no se publican) |
 | `public/en/` | Versión en inglés: `index.html`, `projects.html`, `cv.html`, `cv.pdf`, `CV.md` |
 | `private/cv-completo.pdf`, `private/cv-complete-en.pdf` | CV con teléfono, para enviar directo. Ignorado por git, nunca se publica |
 | `public/404.html`, `public/styles.css`, `public/script.js` | Página de error, estilos y menú/filtros (se editan a mano) |

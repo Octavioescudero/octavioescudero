@@ -5,12 +5,13 @@
  * Entrada:  cv/cv.json (es), cv/cv.en.json (en) y cv/private.json (opcional, ignorado por git).
  * Salida:   public/            → index.html, proyectos.html, cv.html, CV.md, cv.pdf   (español)
  *           public/en/         → index.html, projects.html,  cv.html, CV.md, cv.pdf   (inglés)
- *           private/           → CV con teléfono por idioma, si existe cv/private.json
+ *           private/           → CV con teléfono por idioma, si existe cv/private.json,
+ *                                y un PDF por cada variante de cv/variantes/*.json
  *
  * Sin dependencias: Node 18+ y Chrome o Edge instalados para el PDF.
  * Uso: node scripts/build.mjs [--sin-pdf]
  */
-import { readFileSync, writeFileSync, mkdirSync, existsSync, mkdtempSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, mkdtempSync, rmSync, readdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { tmpdir } from 'node:os';
@@ -170,12 +171,12 @@ function rutaRelativa(desde, hacia, archivo) {
   return `${subir}${hacia.dir ? `${hacia.dir}/` : ''}${archivo}`;
 }
 
-function generarIdioma(lang) {
+function generarIdioma(lang, variante = null) {
   const cfg = IDIOMAS[lang];
   const otroLang = lang === 'es' ? 'en' : 'es';
   const otro = IDIOMAS[otroLang];
   const t = cfg.ui;
-  const cv = JSON.parse(readFileSync(join(raiz, 'cv', cfg.datos), 'utf8'));
+  const cv = { ...JSON.parse(readFileSync(join(raiz, 'cv', cfg.datos), 'utf8')), ...(variante?.cambios ?? {}) };
   const assets = cfg.dir ? '../' : '';
   const salida = cfg.dir ? join(publico, cfg.dir) : publico;
   mkdirSync(salida, { recursive: true });
@@ -573,6 +574,20 @@ ${cv.habilidades.map((h) => `<p><strong>${esc(h.grupo)}:</strong> ${h.items.map(
     return l.join('\n');
   }
 
+  if (variante) {
+    // Variante: solo un PDF privado, nunca se publica en el sitio.
+    if (sinPdf) return;
+    mkdirSync(privado, { recursive: true });
+    const telefono = datosPrivados?.telefono ? { texto: datosPrivados.telefono, href: datosPrivados.telefonoHref } : null;
+    const base = variante.archivo.replace(/\.pdf$/, '');
+    const htmlVariante = join(privado, `${base}.html`);
+    writeFileSync(htmlVariante, paginaImprimible(telefono));
+    const pdfVariante = join(privado, variante.archivo);
+    imprimirPdf(htmlVariante, pdfVariante);
+    console.log(`[${lang}] private/${variante.archivo} (variante, no se publica): ${paginasPdf(pdfVariante)} página(s)`);
+    return;
+  }
+
   writeFileSync(join(salida, 'index.html'), paginaInicio());
   writeFileSync(join(salida, cfg.casos), paginaCasos());
   writeFileSync(join(salida, 'cv.html'), paginaImprimible(null));
@@ -642,3 +657,12 @@ if (!sinPdf) {
   }
 }
 for (const lang of Object.keys(IDIOMAS)) generarIdioma(lang);
+
+// Variantes del CV para postulaciones puntuales: cv/variantes/*.json pisan claves del CV base.
+const dirVariantes = join(raiz, 'cv', 'variantes');
+if (existsSync(dirVariantes)) {
+  for (const nombre of readdirSync(dirVariantes).filter((f) => f.endsWith('.json'))) {
+    const variante = JSON.parse(readFileSync(join(dirVariantes, nombre), 'utf8'));
+    generarIdioma(variante.idioma, variante);
+  }
+}

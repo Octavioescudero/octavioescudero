@@ -57,4 +57,4 @@ Instituto Privado Parroquial San Roque · 2013 — 2020 · Córdoba, Argentina
 ## Languages
 
 - **Spanish:** native.
-- **English:** basic (technical reading).
+- **English:** basic (daily technical reading, steadily improving).

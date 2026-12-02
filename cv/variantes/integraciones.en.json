@@ -1,0 +1,35 @@
+{
+  "idioma": "en",
+  "archivo": "cv-integraciones-en.pdf",
+  "descripcion": "Variante para puestos full stack / integraciones / deployment engineer. Pisa estas claves de cv/cv.en.json.",
+  "cambios": {
+    "titular": "Full Stack Developer",
+    "subtitular": "APIs, system integrations and automation · Backend, CI/CD and cloud",
+    "perfil": "Full stack developer with 5 years at Grupo Conectar building backend features, system integrations and automations for corporate platforms, and running the infrastructure they live on. I work with PHP, JavaScript/Node.js and Python, connect products through their REST APIs, and own the work end to end: requirements with stakeholders, development, CI/CD and production support. Recent work includes AI integrations that connect corporate tools with AI assistants. Capstone in health tech: an AI-powered home monitoring platform for people with Alzheimer's (Django/DRF).",
+    "experiencia": [
+      {
+        "puesto": "DevOps | Full Stack Developer",
+        "empresa": "Grupo Conectar",
+        "ubicacion": "Córdoba, Argentina",
+        "desde": "Dec 2021",
+        "hasta": "Present",
+        "logros": [
+          "Built integration and automation tools in Node.js on top of the REST APIs of corporate products such as Veeam, UniFi, ManageEngine Endpoint Central and Google Workspace, connecting them to AI assistants with read-only, least-privilege access.",
+          "Turned business requirements into working software: gathered requirements with stakeholders, defined business rules and built PHP modules for the company's commercial and administrative system (billing, orders, quotes, opportunities).",
+          "Owned production support for that system: incident triage, fixes and Git-based change management through branches and merge requests.",
+          "Designed and maintained GitLab CI/CD pipelines and Docker containers for automated testing and deployments to test, staging and production.",
+          "Wrote custom PowerShell collectors and Zabbix templates to monitor backups and scheduled report refreshes, with early alerting on failures.",
+          "Rolled out Grafana and Power BI Report Server so business teams have live reports and metrics.",
+          "Managed hybrid infrastructure (VMware vSphere, AWS, DigitalOcean, Cloudflare): Linux and Windows Server, Nginx, Active Directory and networking."
+        ]
+      }
+    ],
+    "habilidades": [
+      { "grupo": "Development", "items": ["PHP", "JavaScript", "Node.js", "Python", "Django / DRF", "REST APIs", "HTML", "CSS"] },
+      { "grupo": "Integrations and automation", "items": ["API integrations", "AI integrations", "Bash", "PowerShell", "Claude Code", "OpenCode"] },
+      { "grupo": "CI/CD and cloud", "items": ["GitLab CI/CD", "Git", "Docker", "AWS", "DigitalOcean", "Cloudflare", "Linux", "Nginx"] },
+      { "grupo": "Monitoring and reporting", "items": ["Zabbix", "Grafana", "Power BI Report Server"] },
+      { "grupo": "Analysis and management", "items": ["Business analysis", "Requirements gathering", "Stakeholder communication", "Technical documentation", "Scrum", "Jira"] }
+    ]
+  }
+}
