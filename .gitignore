@@ -1,0 +1,12 @@
+# CV original con datos sensibles (CUIL, fecha de nacimiento): nunca se publica
+*.pdf
+!public/cv.pdf
+
+# Datos privados del CV (teléfono) y salidas que los contienen
+cv/private.json
+private/
+
+# Herramientas locales
+.wrangler/
+.atl/
+node_modules/

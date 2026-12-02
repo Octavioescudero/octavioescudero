@@ -1,0 +1,9 @@
+{
+  "name": "octavioescudero",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:sin-pdf": "node scripts/build.mjs --sin-pdf"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "nombre": "Octavio Matias Escudero Marusich",
+  "titular": "DevOps Engineer",
+  "subtitular": "Infraestructura, CI/CD, monitoreo y automatización · Desarrollo backend",
+  "ubicacion": "Córdoba, Argentina",
+  "email": "octavioescudero448@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/octavioescudero",
+  "github": "https://github.com/Octavioescudero",
+  "descripcionMeta": "CV de Octavio Matias Escudero Marusich, DevOps Engineer en Córdoba, Argentina: infraestructura híbrida, CI/CD, monitoreo, automatización con IA y desarrollo backend.",
+  "perfil": "DevOps con 5 años de experiencia en infraestructura híbrida (on-premise, AWS y DigitalOcean), CI/CD con GitLab, monitoreo con Zabbix y Grafana, y reporting con Power BI Report Server. Combino la operación de entornos productivos con el desarrollo backend y el análisis funcional de sistemas corporativos, y desarrollo herramientas que integran IA en el trabajo diario del área. Estudiante avanzado de Ingeniería en Sistemas de Información (UTN-FRC).",
+  "destacados": [
+    {
+      "etiqueta": "Rol actual",
+      "valor": "DevOps / Full Stack en Grupo Conectar"
+    },
+    {
+      "etiqueta": "Experiencia",
+      "valor": "5 años · desde diciembre 2021"
+    },
+    {
+      "etiqueta": "Foco",
+      "valor": "Infraestructura, CI/CD, monitoreo y automatización"
+    },
+    {
+      "etiqueta": "Formación",
+      "valor": "Ing. en Sistemas de Información (UTN-FRC) · estudiante avanzado"
+    }
+  ],
+  "experiencia": [
+    {
+      "puesto": "DevOps | Full Stack Developer",
+      "empresa": "Grupo Conectar",
+      "ubicacion": "Córdoba, Argentina",
+      "desde": "Dic. 2021",
+      "hasta": "Presente",
+      "logros": [
+        "Administración de infraestructura híbrida on-premise y cloud (VMware vSphere, AWS, DigitalOcean, Cloudflare): servidores Linux y Windows Server, Nginx, Active Directory y redes Mikrotik, Cisco y Ubiquiti.",
+        "Diseño y mantenimiento de pipelines de GitLab CI/CD y contenedores Docker para el despliegue automatizado en test, staging y producción.",
+        "Monitoreo de servidores, servicios y backups con Zabbix y Grafana, incluidas integraciones propias para Veeam Backup & Replication, con alertas tempranas ante fallas.",
+        "Implementación de Grafana y Power BI Report Server para que las áreas de negocio cuenten con reportes y métricas en vivo.",
+        "Desarrollo de herramientas de automatización e integración con IA que conectan productos corporativos como Veeam, ManageEngine Endpoint Central y Google Workspace, y agilizan la operación de la infraestructura.",
+        "Análisis funcional y desarrollo backend en PHP del sistema corporativo de gestión comercial y administrativa: relevamiento, reglas de negocio, nuevos módulos y resolución de incidentes.",
+        "Documentación técnica, gestión de cambios con Git y soporte a usuarios internos."
+      ]
+    }
+  ],
+  "tesis": {
+    "titulo": "Aurora: acompañamiento y monitoreo domiciliario para personas con Alzheimer",
+    "institucion": "UTN Regional Córdoba",
+    "anio": "2026",
+    "metodologia": "Scrum",
+    "puntos": [
+      "Ecosistema para personas con Alzheimer (FAST ≤5): asistente de voz en Raspberry Pi, wearable biométrico, app para cuidadores y backend con IA.",
+      "Rol Backend / DevOps: definí arquitectura, stack y cronograma; participé en el backend Django/DRF, la infraestructura y los despliegues. Resultado: prototipo funcional de punta a punta."
+    ]
+  },
+  "educacion": [
+    {
+      "titulo": "Ingeniería en Sistemas de Información",
+      "institucion": "Universidad Tecnológica Nacional, Regional Córdoba",
+      "periodo": "2021 — Actualidad",
+      "nota": "Estudiante avanzado: 3 materias para el título",
+      "graduacionPrevista": null
+    },
+    {
+      "titulo": "Técnico Electrónico",
+      "institucion": "Instituto Privado Parroquial San Roque",
+      "periodo": "2013 — 2020",
+      "nota": "Córdoba, Argentina",
+      "graduacionPrevista": null
+    }
+  ],
+  "habilidades": [
+    {
+      "grupo": "Infraestructura y cloud",
+      "items": [
+        "Linux",
+        "Windows Server",
+        "VMware vSphere",
+        "Active Directory",
+        "AWS",
+        "DigitalOcean",
+        "Cloudflare",
+        "Nginx",
+        "Docker",
+        "Redes (Mikrotik, Cisco, Ubiquiti)"
+      ]
+    },
+    {
+      "grupo": "CI/CD y automatización",
+      "items": [
+        "GitLab CI/CD",
+        "Git",
+        "Bash",
+        "PowerShell",
+        "Terraform (básico)"
+      ]
+    },
+    {
+      "grupo": "Monitoreo, backup y reporting",
+      "items": [
+        "Zabbix",
+        "Grafana",
+        "Power BI Report Server",
+        "Veeam Backup & Replication"
+      ]
+    },
+    {
+      "grupo": "Plataformas corporativas",
+      "items": [
+        "ManageEngine Endpoint Central",
+        "Google Workspace",
+        "UniFi"
+      ]
+    },
+    {
+      "grupo": "Desarrollo",
+      "items": [
+        "PHP",
+        "JavaScript",
+        "Node.js",
+        "Python",
+        "APIs REST"
+      ]
+    },
+    {
+      "grupo": "IA aplicada",
+      "items": [
+        "Integraciones con IA",
+        "Automatización",
+        "Claude Code",
+        "OpenCode"
+      ]
+    },
+    {
+      "grupo": "Análisis y gestión",
+      "items": [
+        "Análisis funcional",
+        "Relevamiento de requerimientos",
+        "Documentación técnica",
+        "Scrum",
+        "Jira"
+      ]
+    }
+  ],
+  "idiomas": [
+    {
+      "idioma": "Español",
+      "nivel": "nativo"
+    },
+    {
+      "idioma": "Inglés",
+      "nivel": "básico (lectura técnica)"
+    }
+  ],
+  "casos": [
+    {
+      "categoria": "ia",
+      "tipo": "IA aplicada a operaciones",
+      "alcance": "Experiencia corporativa · privada",
+      "titulo": "Automatización e integración con IA",
+      "contexto": "La información operativa estaba repartida entre distintos productos y consolas, y cada consulta requería entrar a cada uno por separado.",
+      "aporte": "Desarrollé herramientas que conectan productos corporativos como Veeam, UniFi, ManageEngine Endpoint Central, Google Workspace y Power BI Report Server con asistentes de IA, con acceso de solo lectura y permisos mínimos.",
+      "resultado": "Consultas operativas más rápidas, centralizadas y seguras para el equipo.",
+      "tags": [
+        "Node.js",
+        "APIs REST",
+        "IA",
+        "Veeam",
+        "ManageEngine",
+        "Google Workspace"
+      ]
+    },
+    {
+      "categoria": "infra",
+      "tipo": "Entrega de software",
+      "alcance": "Experiencia corporativa · privada",
+      "titulo": "Pipelines de CI/CD",
+      "contexto": "Los cambios tienen que pasar por distintos entornos antes de llegar a producción.",
+      "aporte": "Diseño y mantengo pipelines de GitLab CI/CD que automatizan pruebas, validaciones y despliegues por entorno, con contenedores Docker.",
+      "resultado": "Despliegues repetibles y validaciones automáticas en cada cambio, en lugar de pasos manuales.",
+      "tags": [
+        "GitLab CI",
+        "Docker",
+        "Git"
+      ]
+    },
+    {
+      "categoria": "infra",
+      "tipo": "Infraestructura",
+      "alcance": "Experiencia corporativa · privada",
+      "titulo": "Infraestructura híbrida y cloud",
+      "contexto": "Servicios repartidos entre virtualización on-premise con VMware, AWS, DigitalOcean y Cloudflare, con redes de varios fabricantes.",
+      "aporte": "Administro servidores Linux y Windows Server, Nginx, Active Directory y redes Mikrotik, Cisco y Ubiquiti; participo en la configuración, el mantenimiento y la evolución de los entornos.",
+      "resultado": "Operación diaria y continuidad de los servicios en entornos híbridos.",
+      "tags": [
+        "AWS",
+        "DigitalOcean",
+        "VMware",
+        "Cloudflare",
+        "Linux",
+        "Windows Server",
+        "Active Directory",
+        "Nginx",
+        "Mikrotik",
+        "Cisco",
+        "Ubiquiti"
+      ]
+    },
+    {
+      "categoria": "operaciones",
+      "tipo": "Monitoreo",
+      "alcance": "Experiencia corporativa · privada",
+      "titulo": "Monitoreo y alertas",
+      "contexto": "Las fallas en servicios, backups o procesos programados suelen pasar desapercibidas hasta que alguien necesita el dato.",
+      "aporte": "Implementé y amplié el monitoreo con Zabbix y Grafana sobre servidores, servicios y procesos críticos, con plantillas e integraciones propias para Veeam Backup & Replication y Power BI Report Server.",
+      "resultado": "Detección temprana de fallas y mayor visibilidad operativa.",
+      "tags": [
+        "Zabbix",
+        "Grafana",
+        "Veeam",
+        "PowerShell",
+        "Linux"
+      ]
+    },
+    {
+      "categoria": "operaciones",
+      "tipo": "Operaciones",
+      "alcance": "Experiencia corporativa · privada",
+      "titulo": "Documentación y gestión de cambios",
+      "contexto": "El conocimiento operativo vivía en personas y en documentos sueltos.",
+      "aporte": "Ordené la documentación técnica, el inventario y los procedimientos en un repositorio versionado, con un flujo de cambios revisado.",
+      "resultado": "Una fuente de verdad única para el equipo y cambios trazables.",
+      "tags": [
+        "Git",
+        "GitLab",
+        "Documentación",
+        "Runbooks"
+      ]
+    },
+    {
+      "categoria": "backend",
+      "tipo": "Desarrollo backend",
+      "alcance": "Experiencia corporativa · privada",
+      "titulo": "Sistema corporativo de gestión",
+      "contexto": "Un sistema corporativo reúne procesos administrativos, comerciales y operativos de distintas áreas.",
+      "aporte": "Como analista funcional y desarrollador, relevo necesidades, defino reglas de negocio, desarrollo módulos en PHP y atiendo incidentes.",
+      "resultado": "Procesos de distintas áreas integrados en un mismo sistema y mantenidos en producción.",
+      "tags": [
+        "PHP",
+        "Análisis funcional",
+        "Reglas de negocio",
+        "GitLab",
+        "APIs"
+      ]
+    },
+    {
+      "categoria": "reporting",
+      "tipo": "Reporting",
+      "alcance": "Experiencia corporativa · privada",
+      "titulo": "Reporting y visualización",
+      "contexto": "Las áreas de negocio necesitaban reportes y métricas en vivo para acompañar la operación.",
+      "aporte": "Impulsé y llevé adelante la implementación de Grafana y Power BI Report Server como plataformas internas de reportes y tableros.",
+      "resultado": "Tableros y reportes disponibles para el seguimiento operativo y de negocio.",
+      "tags": [
+        "Grafana",
+        "Power BI Report Server",
+        "Reporting"
+      ]
+    },
+    {
+      "categoria": "educativo",
+      "tipo": "Tesis de grado",
+      "alcance": "UTN-FRC · 2026",
+      "titulo": "Aurora: acompañamiento y monitoreo domiciliario para personas con Alzheimer",
+      "contexto": "Tesis desarrollada con Scrum para acompañar y monitorear en el hogar a personas con Alzheimer (FAST ≤5).",
+      "aporte": "Como Backend / DevOps, definí arquitectura, stack y cronograma, y participé en el backend Django/DRF, la infraestructura y los despliegues.",
+      "resultado": "Prototipo funcional con app para cuidadores, backend, dispositivo Raspberry Pi y worker de IA.",
+      "tags": [
+        "Python",
+        "Django",
+        "DRF",
+        "Raspberry Pi",
+        "IA",
+        "Scrum"
+      ]
+    }
+  ]
+}
